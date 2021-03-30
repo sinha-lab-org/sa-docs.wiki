@@ -1,0 +1,3 @@
+Welcome to the documentation for SymphonyAnalysis (SinhaLab)!
+
+Rest of the docs will soon follow here ...
